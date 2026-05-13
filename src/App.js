@@ -1,23 +1,34 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
 import './App.css';
 
 function App() {
+  const [count, setCount] = useState(0);
+  const [text, setText] = useState('');
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
+    <div className="container">
+      <div className="card">
+        <h1>{count}</h1>
+        
+        <p className="goal-text">
+          {count >= 5 ? "Goal Reached!" : "Keep going..."}
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+
+        <div className="button-group">
+          <button onClick={() => setCount(count + 1)}>+</button>
+          <button onClick={() => setCount(count - 1)}>-</button>
+          <button onClick={() => setCount(0)} className="reset">Reset</button>
+        </div>
+
+        <div className="input-section">
+          <input 
+            type="text" 
+            placeholder="Type a message..." 
+            onChange={(e) => setText(e.target.value)} 
+          />
+          <p className="display-text">{text}</p>
+        </div>
+      </div>
     </div>
   );
 }

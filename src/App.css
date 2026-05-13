@@ -1,38 +1,85 @@
-.App {
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: 'Inter', -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card {
+  border: 1px solid #000;
+  padding: 3rem;
+  min-width: 300px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1 {
+  font-size: 4rem;
+  margin: 0;
+  font-weight: 200;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.goal-text {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  height: 20px; 
 }
 
-.App-link {
-  color: #61dafb;
+
+.button-group {
+  margin: 2rem 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button {
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.reset {
+  background: transparent;
+  color: #000;
+}
+
+.reset:hover {
+  background: #000;
+  color: #fff;
+}
+
+
+.input-section {
+  margin-top: 2rem;
+}
+
+input {
+  border: none;
+  border-bottom: 1px solid #000;
+  padding: 10px;
+  width: 100%;
+  outline: none;
+  text-align: center;
+}
+
+.display-text {
+  margin-top: 10px;
+  font-style: italic;
+  min-height: 1.2em;
 }
